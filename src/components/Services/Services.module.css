@@ -1,0 +1,54 @@
+.servicesSection{
+    background: rgb(75, 89, 247); /* Page background */
+    padding: 60px 0 80px; /* Prevent margin-collapsing white strip */
+}
+
+.sectionTitle{
+    color: #ffffff;
+    text-align: center;
+    font-size: 56px; /* Larger like image */
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 0 0 36px; /* Remove top margin to avoid white gap */
+}
+
+.cardWrapper{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(280px, 1fr));
+    justify-content: center;
+    gap: 48px; /* Slightly larger gaps like image */
+    padding: 0; /* Outer section controls vertical spacing */
+    background: rgb(75, 89, 247); /* Exact deep blue background from image - overridden to requested rgb(75, 89, 247) */
+    min-height: auto;
+    max-width: 1280px; /* Expanded to fit wider cards */
+    margin: 0 auto; /* Center wrapper */
+}
+
+.cardWrapper h1 {
+    color: white;
+    text-align: center; /* Center aligned as per image */
+    font-size: 48px;
+    margin-bottom: 50px;
+    width: 100%;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 1280px){
+    .sectionTitle{ font-size: 48px; }
+}
+
+@media (max-width: 1024px){
+    .sectionTitle{ font-size: 44px; }
+    .cardWrapper{ grid-template-columns: repeat(2, minmax(280px, 1fr)); gap: 32px; justify-items: center; }
+}
+
+@media (max-width: 768px){
+    .servicesSection{ padding: 40px 24px 60px; }
+    .sectionTitle{ font-size: 36px; margin-bottom: 28px; }
+    .cardWrapper{ grid-template-columns: 1fr; gap: 24px; padding: 0; max-width: 560px; margin: 0 auto; justify-items: center; }
+}
+
+@media (min-width: 1440px){
+    .cardWrapper{ max-width: 1320px; gap: 56px; }
+}
